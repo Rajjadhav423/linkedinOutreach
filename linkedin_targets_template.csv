@@ -1,0 +1,2 @@
+linkedin_url,first_name,last_name,company,role,status,final_note,sent_timestamp,accepted_timestamp,withdrawn_timestamp,error
+https://www.linkedin.com/in/example-profile/,Example,Person,ExampleCo,Founder,paused,,,,,LinkedIn login required
